@@ -1,0 +1,23 @@
+{
+  "name": "us-statutory-deadlines-dataset",
+  "version": "2026.12.0",
+  "description": "Structured JSON and CSV tables of 50-state (+ D.C.) U.S. statutory deadlines for security deposits, sublease consent, DMV seller release notices, notary jurats, and deed recording.",
+  "license": "MIT",
+  "author": "Aziz Dogru",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azizdogru/us-statutory-deadlines-dataset.git"
+  },
+  "keywords": [
+    "us-law",
+    "statutes",
+    "dataset",
+    "security-deposit",
+    "dmv",
+    "notary",
+    "real-estate",
+    "json",
+    "csv"
+  ],
+  "types": "types/index.ts"
+}

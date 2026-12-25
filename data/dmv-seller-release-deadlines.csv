@@ -1,0 +1,52 @@
+code,state,agency_name,official_form,reporting_deadline_days,governing_statute,online_filing_available
+AL,Alabama,Alabama Department of Revenue - Motor Vehicle Division,Form MVT 5-13 (Notice of Sale),10,Ala. Code § 32-8-44,true
+AK,Alaska,Alaska Division of Motor Vehicles (DMV),Form 824 (Notice of Transfer of Pending Lien),10,Alaska Stat. § 28.10.271,true
+AZ,Arizona,Arizona Motor Vehicle Division (MVD),Form 96-0175 (Sold Notice),10,A.R.S. § 28-2058,true
+AR,Arkansas,Arkansas Department of Finance and Administration - Office of Motor Vehicles,Form 10-381 (Notice of Transfer of Ownership),10,Ark. Code § 27-14-913,true
+CA,California,California Department of Motor Vehicles (DMV),Form REG 138 (Notice of Transfer and Release of Liability),5,"Cal. Veh. Code §§ 5602, 5900",true
+CO,Colorado,Colorado Division of Motor Vehicles (DMV),Form DR 2489 (Notice of Transfer / Bill of Sale),5,C.R.S. § 42-6-109,true
+CT,Connecticut,Connecticut Department of Motor Vehicles (DMV),Form H-31 (Bill of Sale & Notice of Transfer),10,Conn. Gen. Stat. § 14-16,true
+DE,Delaware,Delaware Division of Motor Vehicles (DMV),Form MV-212 (Notice of Sale & Assignment of Title),30,21 Del. C. § 2506,true
+DC,District of Columbia,District of Columbia Department of Motor Vehicles (DC DMV),DC DMV Notice of Transfer & Tag Surrender Certificate,5,"D.C. Mun. Regs. tit. 18, § 411",true
+FL,Florida,Florida Department of Highway Safety and Motor Vehicles (FLHSMV),Form HSMV 82050 (Notice of Sale and/or Bill of Sale),30,Fla. Stat. § 319.22(2),true
+GA,Georgia,Georgia Department of Revenue - Motor Vehicle Division,Form T-107 (Notice of Transfer & Affidavit),10,O.C.G.A. § 40-3-32,true
+HI,Hawaii,City and County of Honolulu / County Motor Vehicle Divisions,Form CS-L(MVR) 53 (Notice of Transfer),10,Haw. Rev. Stat. § 286-52,false
+ID,Idaho,Idaho Transportation Department - Division of Motor Vehicles,Form ITD 3120 (Notice of Release of Liability),10,Idaho Code § 49-509,true
+IL,Illinois,Illinois Secretary of State - Vehicle Services Department,Form VSD-703 (Seller Report of Sale),20,625 ILCS 5/3-112,true
+IN,Indiana,Indiana Bureau of Motor Vehicles (BMV),Form 44237 (Bill of Sale & Liability Notification),30,Ind. Code § 9-17-3-3,true
+IA,Iowa,Iowa Department of Transportation - Motor Vehicle Division,Form 411107 (Notice of Sale of Motor Vehicle),30,Iowa Code § 321.49,true
+KS,Kansas,Kansas Department of Revenue - Division of Vehicles,Form TR-216 (Seller’s Notification of Sale),10,Kan. Stat. Ann. § 8-135,true
+KY,Kentucky,Kentucky Transportation Cabinet - Department of Vehicle Regulation,Form TC 96-182 (Application for Title/Registration & Seller Statement),15,KRS 186A.215,false
+LA,Louisiana,Louisiana Office of Motor Vehicles (OMV),Form DPSMV 1697 (Notice of Vehicle Transfer),15,La. R.S. § 32:705,true
+ME,Maine,Maine Bureau of Motor Vehicles (BMV),Form MVT-16 (Notice of Transfer of Ownership),14,29-A M.R.S. § 653,false
+MD,Maryland,Maryland Motor Vehicle Administration (MVA),Form VR-181 (Notice of Transfer & Bill of Sale),30,"Md. Code, Transp. § 13-113",true
+MA,Massachusetts,Massachusetts Registry of Motor Vehicles (RMV),RMV Bill of Sale & Registration Cancellation Form,7,"Mass. Gen. Laws ch. 90D, § 15",true
+MI,Michigan,Michigan Secretary of State (SOS),Form TR-208 (Notice of Abandonment & Sale Record),10,MCL 257.240,true
+MN,Minnesota,Minnesota Driver and Vehicle Services (DVS),Form PS2000 (Report of Sale),10,Minn. Stat. § 168A.10,true
+MS,Mississippi,Mississippi Department of Revenue - Motor Vehicle Division,Form 78-015 (Fast Track Assignment & Transfer),7,Miss. Code § 63-21-31,false
+MO,Missouri,Missouri Department of Revenue (DOR),Form 5049 (Notice of Sale),30,Mo. Rev. Stat. § 301.196,true
+MT,Montana,Montana Motor Vehicle Division (MVD),Form MV-24 (Notice of Security Interest / Sale),20,Mont. Code Ann. § 61-3-220,false
+NE,Nebraska,Nebraska Department of Motor Vehicles (DMV),Form DMV-06 (Notification of Vehicle Sale),30,Neb. Rev. Stat. § 60-149,true
+NV,Nevada,Nevada Department of Motor Vehicles (DMV),Form VP-104 (Bill of Sale & Release of Liability),5,NRS 482.399,true
+NH,New Hampshire,New Hampshire Division of Motor Vehicles (DMV),Form TDMV 22A (Notice of Sale),10,N.H. Rev. Stat. § 261:14,false
+NJ,New Jersey,New Jersey Motor Vehicle Commission (NJMVC),NJMVC Universal Title Transfer Notice,10,N.J.S.A. 39:10-9,true
+NM,New Mexico,New Mexico Motor Vehicle Division (MVD),Form MVD-10048 (Notice of Vehicle Sold),30,N.M. Stat. Ann. § 66-3-101,true
+NY,New York,New York State Department of Motor Vehicles (NYSDMV),Form MV-912 (Vehicle Bill of Sale & Statement of Transaction),10,N.Y. Veh. & Traf. Law § 420,true
+NC,North Carolina,North Carolina Division of Motor Vehicles (NCDMV),Form MVR-180 (Notice of Transfer of Vehicle),28,N.C. Gen. Stat. § 20-72,true
+ND,North Dakota,North Dakota Department of Transportation - Motor Vehicle Division,Form SFN 2872 (Notice of Transfer of Vehicle),30,N.D. Cent. Code § 39-05-17,true
+OH,Ohio,Ohio Bureau of Motor Vehicles (BMV),Form BMV 3774 (Customer Request to Cancel Vehicle Registration),30,Ohio Rev. Code § 4505.03,true
+OK,Oklahoma,Oklahoma Tax Commission - Motor Vehicle Division / Service Oklahoma,Form 773 (Notice of Transfer of Ownership),30,47 Okla. Stat. § 1107,true
+OR,Oregon,Oregon Driver and Motor Vehicle Services (DMV),Form 735-6890 (Notice of Sale or Transfer of a Vehicle),10,ORS 803.112,true
+PA,Pennsylvania,Pennsylvania Department of Transportation (PennDOT),Form MV-4ST (Vehicle Sales and Use Tax Return / Transfer Record),10,75 Pa.C.S. § 1111,false
+RI,Rhode Island,Rhode Island Division of Motor Vehicles (DMV),Form T-334 (Notice of Sale),10,R.I. Gen. Laws § 31-4-1,true
+SC,South Carolina,South Carolina Department of Motor Vehicles (SCDMV),Form 416 (Notice of Vehicle Sold),45,S.C. Code Ann. § 56-19-360,true
+SD,South Dakota,South Dakota Department of Revenue - Motor Vehicle Division,Form MV-2200 (Seller’s Report of Sale),45,SDCL 32-3-26,true
+TN,Tennessee,Tennessee Department of Revenue - Vehicle Services Division,Form RV-F1315801 (Notice of Sale of a Motor Vehicle),30,Tenn. Code Ann. § 55-4-101,true
+TX,Texas,Texas Department of Motor Vehicles (TxDMV),Form VTR-346 (Texas Motor Vehicle Transfer Notification),30,Tex. Transp. Code § 501.147,true
+UT,Utah,Utah State Tax Commission - Motor Vehicle Division (DMV),Form TC-839 (Notice of Sale),10,Utah Code § 41-1a-701,true
+VT,Vermont,Vermont Department of Motor Vehicles (DMV),Form VD-119 (Vehicle Transfer & Tax Form),10,23 V.S.A. § 2023,false
+VA,Virginia,Virginia Department of Motor Vehicles (DMV),Form SUT-1 (Vehicle Transfer Notification),10,Va. Code Ann. § 46.2-618,true
+WA,Washington,Washington State Department of Licensing (DOL),Form TD-420-040 (Vehicle Report of Sale),5,RCW 46.12.650,true
+WV,West Virginia,West Virginia Division of Motor Vehicles (DMV),Form DMV-4-TR (Notice of Vehicle Transfer),10,W. Va. Code § 17A-4-1,false
+WI,Wisconsin,Wisconsin Department of Transportation (WisDOT),Form MV2459 (Seller’s Notification of Sale),30,Wis. Stat. § 342.15,true
+WY,Wyoming,Wyoming Department of Transportation (WYDOT),Form MV-600 (Notice of Sale),30,Wyo. Stat. § 31-2-104,false

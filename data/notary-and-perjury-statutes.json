@@ -1,0 +1,410 @@
+[
+  {
+    "code": "AL",
+    "state": "Alabama",
+    "notary_act": "Alabama Uniform Notarial Act",
+    "notary_statute": "Ala. Code § 12-21-6",
+    "perjury_statute": "Ala. Code § 13A-10-101",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "AK",
+    "state": "Alaska",
+    "notary_act": "Alaska Notaries Public Act",
+    "notary_statute": "Alaska Stat. § 09.63.020",
+    "perjury_statute": "Alaska Stat. § 11.56.200",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "AZ",
+    "state": "Arizona",
+    "notary_act": "Arizona Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Ariz. Rev. Stat. § 33-505",
+    "perjury_statute": "Ariz. Rev. Stat. § 13-2702",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "AR",
+    "state": "Arkansas",
+    "notary_act": "Arkansas Notary Public Law",
+    "notary_statute": "Ark. Code § 16-45-102",
+    "perjury_statute": "Ark. Code § 5-53-102",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "CA",
+    "state": "California",
+    "notary_act": "California Notary Law (Cal. Gov. Code § 8202)",
+    "notary_statute": "Cal. Civ. Proc. Code § 2009 & § 2015.5",
+    "perjury_statute": "Cal. Penal Code § 118",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "CO",
+    "state": "Colorado",
+    "notary_act": "Colorado Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Colo. Rev. Stat. § 24-21-505 (RULONA)",
+    "perjury_statute": "Colo. Rev. Stat. § 18-8-502",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "CT",
+    "state": "Connecticut",
+    "notary_act": "Connecticut Uniform Law on Notarial Acts",
+    "notary_statute": "Conn. Gen. Stat. § 1-28 et seq.",
+    "perjury_statute": "Conn. Gen. Stat. § 53a-156",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "DE",
+    "state": "Delaware",
+    "notary_act": "Delaware Revised Uniform Law on Notarial Acts",
+    "notary_statute": "29 Del. C. § 4328 (RULONA)",
+    "perjury_statute": "11 Del. C. § 1221",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "DC",
+    "state": "District of Columbia",
+    "notary_act": "D.C. Revised Uniform Law on Notarial Acts",
+    "notary_statute": "D.C. Code § 1-1231.15 (RULONA)",
+    "perjury_statute": "D.C. Code § 22-2402",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "FL",
+    "state": "Florida",
+    "notary_act": "Florida Notaries Public Law (Fla. Stat. § 117.05)",
+    "notary_statute": "Fla. Stat. § 92.50 & § 92.525",
+    "perjury_statute": "Fla. Stat. § 837.012",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "GA",
+    "state": "Georgia",
+    "notary_act": "Georgia Notaries Public Act",
+    "notary_statute": "Ga. Code § 9-10-110 & § 45-17-8",
+    "perjury_statute": "Ga. Code § 16-10-70",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "HI",
+    "state": "Hawaii",
+    "notary_act": "Hawaii Notaries Public Law",
+    "notary_statute": "Haw. Rev. Stat. § 456-14",
+    "perjury_statute": "Haw. Rev. Stat. § 710-1060",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "ID",
+    "state": "Idaho",
+    "notary_act": "Idaho Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Idaho Code § 51-115 (RULONA)",
+    "perjury_statute": "Idaho Code § 18-5401",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "IL",
+    "state": "Illinois",
+    "notary_act": "Illinois Notary Public Act (5 ILCS 312/)",
+    "notary_statute": "735 ILCS 5/1-109",
+    "perjury_statute": "720 ILCS 5/32-2",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "IN",
+    "state": "Indiana",
+    "notary_act": "Indiana Uniform Law on Notarial Acts",
+    "notary_statute": "Ind. Code § 33-42-0.5 (RULONA)",
+    "perjury_statute": "Ind. Code § 35-44.1-2-1",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "IA",
+    "state": "Iowa",
+    "notary_act": "Iowa Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Iowa Code § 9B.15 (RULONA)",
+    "perjury_statute": "Iowa Code § 720.2",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "KS",
+    "state": "Kansas",
+    "notary_act": "Kansas Uniform Law on Notarial Acts",
+    "notary_statute": "Kan. Stat. § 53-508",
+    "perjury_statute": "Kan. Stat. § 21-5903",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "KY",
+    "state": "Kentucky",
+    "notary_act": "Kentucky Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Ky. Rev. Stat. § 423.310 (RULONA)",
+    "perjury_statute": "Ky. Rev. Stat. § 523.020",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "LA",
+    "state": "Louisiana",
+    "notary_act": "Louisiana Civil Law Notary System",
+    "notary_statute": "La. Code Civ. Proc. art. 197",
+    "perjury_statute": "La. Rev. Stat. § 14:123",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "ME",
+    "state": "Maine",
+    "notary_act": "Maine Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Me. Rev. Stat. tit. 4, § 1915 (RULONA)",
+    "perjury_statute": "Me. Rev. Stat. tit. 17-A, § 451",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "MD",
+    "state": "Maryland",
+    "notary_act": "Maryland Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Md. Code, State Gov't § 18-216 (RULONA)",
+    "perjury_statute": "Md. Code, Crim. Law § 9-101",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "MA",
+    "state": "Massachusetts",
+    "notary_act": "Massachusetts Notary Public Standards",
+    "notary_statute": "Mass. Gen. Laws ch. 222, § 15",
+    "perjury_statute": "Mass. Gen. Laws ch. 268, § 1",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "MI",
+    "state": "Michigan",
+    "notary_act": "Michigan Notary Public Act",
+    "notary_statute": "Mich. Comp. Laws § 55.287",
+    "perjury_statute": "Mich. Comp. Laws § 750.422",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "MN",
+    "state": "Minnesota",
+    "notary_act": "Minnesota Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Minn. Stat. § 358.65 (RULONA)",
+    "perjury_statute": "Minn. Stat. § 609.48",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "MS",
+    "state": "Mississippi",
+    "notary_act": "Mississippi Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Miss. Code § 25-34-31 (RULONA)",
+    "perjury_statute": "Miss. Code § 97-9-59",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "MO",
+    "state": "Missouri",
+    "notary_act": "Missouri Notary Public Act",
+    "notary_statute": "Mo. Rev. Stat. § 486.745",
+    "perjury_statute": "Mo. Rev. Stat. § 575.040",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "MT",
+    "state": "Montana",
+    "notary_act": "Montana Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Mont. Code § 1-5-616 (RULONA)",
+    "perjury_statute": "Mont. Code § 45-7-201",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "NE",
+    "state": "Nebraska",
+    "notary_act": "Nebraska Uniform Law on Notarial Acts",
+    "notary_statute": "Neb. Rev. Stat. § 64-105",
+    "perjury_statute": "Neb. Rev. Stat. § 28-915",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "NV",
+    "state": "Nevada",
+    "notary_act": "Nevada Notaries Public Act",
+    "notary_statute": "Nev. Rev. Stat. § 240.1665",
+    "perjury_statute": "Nev. Rev. Stat. § 199.120",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "NH",
+    "state": "New Hampshire",
+    "notary_act": "New Hampshire Uniform Law on Notarial Acts",
+    "notary_statute": "N.H. Rev. Stat. § 456-B:8",
+    "perjury_statute": "N.H. Rev. Stat. § 641:1",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "NJ",
+    "state": "New Jersey",
+    "notary_act": "New Jersey Notaries Public Act",
+    "notary_statute": "N.J. Stat. § 52:7-10.8",
+    "perjury_statute": "N.J. Stat. § 2C:28-1",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "NM",
+    "state": "New Mexico",
+    "notary_act": "New Mexico Revised Uniform Law on Notarial Acts",
+    "notary_statute": "N.M. Stat. § 14-14A-15 (RULONA)",
+    "perjury_statute": "N.M. Stat. § 30-25-1",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "NY",
+    "state": "New York",
+    "notary_act": "New York Executive Law § 135",
+    "notary_statute": "N.Y. C.P.L.R. § 2309",
+    "perjury_statute": "N.Y. Penal Law § 210.15",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "NC",
+    "state": "North Carolina",
+    "notary_act": "North Carolina Notary Public Act",
+    "notary_statute": "N.C. Gen. Stat. § 10B-43",
+    "perjury_statute": "N.C. Gen. Stat. § 14-209",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "ND",
+    "state": "North Dakota",
+    "notary_act": "North Dakota Revised Uniform Law on Notarial Acts",
+    "notary_statute": "N.D. Cent. Code § 44-06.1-19 (RULONA)",
+    "perjury_statute": "N.D. Cent. Code § 12.1-11-01",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "OH",
+    "state": "Ohio",
+    "notary_act": "Ohio Notary Public Modernization Act",
+    "notary_statute": "Ohio Rev. Code § 147.542",
+    "perjury_statute": "Ohio Rev. Code § 2921.11",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "OK",
+    "state": "Oklahoma",
+    "notary_act": "Oklahoma Uniform Law on Notarial Acts",
+    "notary_statute": "49 Okla. Stat. § 119",
+    "perjury_statute": "21 Okla. Stat. § 491",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "OR",
+    "state": "Oregon",
+    "notary_act": "Oregon Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Or. Rev. Stat. § 194.285 (RULONA)",
+    "perjury_statute": "Or. Rev. Stat. § 162.065",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "PA",
+    "state": "Pennsylvania",
+    "notary_act": "Pennsylvania Revised Uniform Law on Notarial Acts",
+    "notary_statute": "57 Pa. Cons. Stat. § 316 (RULONA)",
+    "perjury_statute": "18 Pa. Cons. Stat. § 4902",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "RI",
+    "state": "Rhode Island",
+    "notary_act": "Rhode Island Revised Uniform Law on Notarial Acts",
+    "notary_statute": "R.I. Gen. Laws § 42-30.1-16 (RULONA)",
+    "perjury_statute": "R.I. Gen. Laws § 11-33-1",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "SC",
+    "state": "South Carolina",
+    "notary_act": "South Carolina Notaries Public Act",
+    "notary_statute": "S.C. Code § 26-1-120",
+    "perjury_statute": "S.C. Code § 16-9-10",
+    "allows_unsworn_declaration": false
+  },
+  {
+    "code": "SD",
+    "state": "South Dakota",
+    "notary_act": "South Dakota Uniform Law on Notarial Acts",
+    "notary_statute": "S.D. Codified Laws § 18-5-1",
+    "perjury_statute": "S.D. Codified Laws § 22-29-1",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "TN",
+    "state": "Tennessee",
+    "notary_act": "Tennessee Notaries Public Law",
+    "notary_statute": "Tenn. Code § 8-16-112",
+    "perjury_statute": "Tenn. Code § 39-16-702",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "TX",
+    "state": "Texas",
+    "notary_act": "Texas Government Code Chapter 406",
+    "notary_statute": "Tex. Civ. Prac. & Rem. Code § 132.001 & § 121.007",
+    "perjury_statute": "Tex. Penal Code § 37.02",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "UT",
+    "state": "Utah",
+    "notary_act": "Utah Notaries Public Reform Act",
+    "notary_statute": "Utah Code § 46-1-6.5",
+    "perjury_statute": "Utah Code § 76-8-502",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "VT",
+    "state": "Vermont",
+    "notary_act": "Vermont Revised Uniform Law on Notarial Acts",
+    "notary_statute": "26 V.S.A. § 5368 (RULONA)",
+    "perjury_statute": "13 V.S.A. § 2901",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "VA",
+    "state": "Virginia",
+    "notary_act": "Virginia Virginia Notaries Act",
+    "notary_statute": "Va. Code § 47.1-16",
+    "perjury_statute": "Va. Code § 18.2-434",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "WA",
+    "state": "Washington",
+    "notary_act": "Washington Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Wash. Rev. Code § 42.45.140 (RULONA)",
+    "perjury_statute": "Wash. Rev. Code § 9A.72.020",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "WV",
+    "state": "West Virginia",
+    "notary_act": "West Virginia Revised Uniform Law on Notarial Acts",
+    "notary_statute": "W. Va. Code § 39-4-16 (RULONA)",
+    "perjury_statute": "W. Va. Code § 61-5-1",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "WI",
+    "state": "Wisconsin",
+    "notary_act": "Wisconsin Revised Uniform Law on Notarial Acts",
+    "notary_statute": "Wis. Stat. § 140.16 (RULONA)",
+    "perjury_statute": "Wis. Stat. § 946.31",
+    "allows_unsworn_declaration": true
+  },
+  {
+    "code": "WY",
+    "state": "Wyoming",
+    "notary_act": "Wyoming Notaries Public Act",
+    "notary_statute": "Wyo. Stat. § 32-3-116",
+    "perjury_statute": "Wyo. Stat. § 6-5-301",
+    "allows_unsworn_declaration": true
+  }
+]

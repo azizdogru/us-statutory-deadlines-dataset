@@ -1,0 +1,461 @@
+[
+  {
+    "code": "AL",
+    "state": "Alabama",
+    "agency_name": "Alabama Department of Revenue - Motor Vehicle Division",
+    "official_form": "Form MVT 5-13 (Notice of Sale)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Ala. Code § 32-8-44",
+    "online_filing_available": true
+  },
+  {
+    "code": "AK",
+    "state": "Alaska",
+    "agency_name": "Alaska Division of Motor Vehicles (DMV)",
+    "official_form": "Form 824 (Notice of Transfer of Pending Lien)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Alaska Stat. § 28.10.271",
+    "online_filing_available": true
+  },
+  {
+    "code": "AZ",
+    "state": "Arizona",
+    "agency_name": "Arizona Motor Vehicle Division (MVD)",
+    "official_form": "Form 96-0175 (Sold Notice)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "A.R.S. § 28-2058",
+    "online_filing_available": true
+  },
+  {
+    "code": "AR",
+    "state": "Arkansas",
+    "agency_name": "Arkansas Department of Finance and Administration - Office of Motor Vehicles",
+    "official_form": "Form 10-381 (Notice of Transfer of Ownership)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Ark. Code § 27-14-913",
+    "online_filing_available": true
+  },
+  {
+    "code": "CA",
+    "state": "California",
+    "agency_name": "California Department of Motor Vehicles (DMV)",
+    "official_form": "Form REG 138 (Notice of Transfer and Release of Liability)",
+    "reporting_deadline_days": 5,
+    "governing_statute": "Cal. Veh. Code §§ 5602, 5900",
+    "online_filing_available": true
+  },
+  {
+    "code": "CO",
+    "state": "Colorado",
+    "agency_name": "Colorado Division of Motor Vehicles (DMV)",
+    "official_form": "Form DR 2489 (Notice of Transfer / Bill of Sale)",
+    "reporting_deadline_days": 5,
+    "governing_statute": "C.R.S. § 42-6-109",
+    "online_filing_available": true
+  },
+  {
+    "code": "CT",
+    "state": "Connecticut",
+    "agency_name": "Connecticut Department of Motor Vehicles (DMV)",
+    "official_form": "Form H-31 (Bill of Sale & Notice of Transfer)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Conn. Gen. Stat. § 14-16",
+    "online_filing_available": true
+  },
+  {
+    "code": "DE",
+    "state": "Delaware",
+    "agency_name": "Delaware Division of Motor Vehicles (DMV)",
+    "official_form": "Form MV-212 (Notice of Sale & Assignment of Title)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "21 Del. C. § 2506",
+    "online_filing_available": true
+  },
+  {
+    "code": "DC",
+    "state": "District of Columbia",
+    "agency_name": "District of Columbia Department of Motor Vehicles (DC DMV)",
+    "official_form": "DC DMV Notice of Transfer & Tag Surrender Certificate",
+    "reporting_deadline_days": 5,
+    "governing_statute": "D.C. Mun. Regs. tit. 18, § 411",
+    "online_filing_available": true
+  },
+  {
+    "code": "FL",
+    "state": "Florida",
+    "agency_name": "Florida Department of Highway Safety and Motor Vehicles (FLHSMV)",
+    "official_form": "Form HSMV 82050 (Notice of Sale and/or Bill of Sale)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Fla. Stat. § 319.22(2)",
+    "online_filing_available": true
+  },
+  {
+    "code": "GA",
+    "state": "Georgia",
+    "agency_name": "Georgia Department of Revenue - Motor Vehicle Division",
+    "official_form": "Form T-107 (Notice of Transfer & Affidavit)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "O.C.G.A. § 40-3-32",
+    "online_filing_available": true
+  },
+  {
+    "code": "HI",
+    "state": "Hawaii",
+    "agency_name": "City and County of Honolulu / County Motor Vehicle Divisions",
+    "official_form": "Form CS-L(MVR) 53 (Notice of Transfer)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Haw. Rev. Stat. § 286-52",
+    "online_filing_available": false
+  },
+  {
+    "code": "ID",
+    "state": "Idaho",
+    "agency_name": "Idaho Transportation Department - Division of Motor Vehicles",
+    "official_form": "Form ITD 3120 (Notice of Release of Liability)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Idaho Code § 49-509",
+    "online_filing_available": true
+  },
+  {
+    "code": "IL",
+    "state": "Illinois",
+    "agency_name": "Illinois Secretary of State - Vehicle Services Department",
+    "official_form": "Form VSD-703 (Seller Report of Sale)",
+    "reporting_deadline_days": 20,
+    "governing_statute": "625 ILCS 5/3-112",
+    "online_filing_available": true
+  },
+  {
+    "code": "IN",
+    "state": "Indiana",
+    "agency_name": "Indiana Bureau of Motor Vehicles (BMV)",
+    "official_form": "Form 44237 (Bill of Sale & Liability Notification)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Ind. Code § 9-17-3-3",
+    "online_filing_available": true
+  },
+  {
+    "code": "IA",
+    "state": "Iowa",
+    "agency_name": "Iowa Department of Transportation - Motor Vehicle Division",
+    "official_form": "Form 411107 (Notice of Sale of Motor Vehicle)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Iowa Code § 321.49",
+    "online_filing_available": true
+  },
+  {
+    "code": "KS",
+    "state": "Kansas",
+    "agency_name": "Kansas Department of Revenue - Division of Vehicles",
+    "official_form": "Form TR-216 (Seller’s Notification of Sale)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Kan. Stat. Ann. § 8-135",
+    "online_filing_available": true
+  },
+  {
+    "code": "KY",
+    "state": "Kentucky",
+    "agency_name": "Kentucky Transportation Cabinet - Department of Vehicle Regulation",
+    "official_form": "Form TC 96-182 (Application for Title/Registration & Seller Statement)",
+    "reporting_deadline_days": 15,
+    "governing_statute": "KRS 186A.215",
+    "online_filing_available": false
+  },
+  {
+    "code": "LA",
+    "state": "Louisiana",
+    "agency_name": "Louisiana Office of Motor Vehicles (OMV)",
+    "official_form": "Form DPSMV 1697 (Notice of Vehicle Transfer)",
+    "reporting_deadline_days": 15,
+    "governing_statute": "La. R.S. § 32:705",
+    "online_filing_available": true
+  },
+  {
+    "code": "ME",
+    "state": "Maine",
+    "agency_name": "Maine Bureau of Motor Vehicles (BMV)",
+    "official_form": "Form MVT-16 (Notice of Transfer of Ownership)",
+    "reporting_deadline_days": 14,
+    "governing_statute": "29-A M.R.S. § 653",
+    "online_filing_available": false
+  },
+  {
+    "code": "MD",
+    "state": "Maryland",
+    "agency_name": "Maryland Motor Vehicle Administration (MVA)",
+    "official_form": "Form VR-181 (Notice of Transfer & Bill of Sale)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Md. Code, Transp. § 13-113",
+    "online_filing_available": true
+  },
+  {
+    "code": "MA",
+    "state": "Massachusetts",
+    "agency_name": "Massachusetts Registry of Motor Vehicles (RMV)",
+    "official_form": "RMV Bill of Sale & Registration Cancellation Form",
+    "reporting_deadline_days": 7,
+    "governing_statute": "Mass. Gen. Laws ch. 90D, § 15",
+    "online_filing_available": true
+  },
+  {
+    "code": "MI",
+    "state": "Michigan",
+    "agency_name": "Michigan Secretary of State (SOS)",
+    "official_form": "Form TR-208 (Notice of Abandonment & Sale Record)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "MCL 257.240",
+    "online_filing_available": true
+  },
+  {
+    "code": "MN",
+    "state": "Minnesota",
+    "agency_name": "Minnesota Driver and Vehicle Services (DVS)",
+    "official_form": "Form PS2000 (Report of Sale)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Minn. Stat. § 168A.10",
+    "online_filing_available": true
+  },
+  {
+    "code": "MS",
+    "state": "Mississippi",
+    "agency_name": "Mississippi Department of Revenue - Motor Vehicle Division",
+    "official_form": "Form 78-015 (Fast Track Assignment & Transfer)",
+    "reporting_deadline_days": 7,
+    "governing_statute": "Miss. Code § 63-21-31",
+    "online_filing_available": false
+  },
+  {
+    "code": "MO",
+    "state": "Missouri",
+    "agency_name": "Missouri Department of Revenue (DOR)",
+    "official_form": "Form 5049 (Notice of Sale)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Mo. Rev. Stat. § 301.196",
+    "online_filing_available": true
+  },
+  {
+    "code": "MT",
+    "state": "Montana",
+    "agency_name": "Montana Motor Vehicle Division (MVD)",
+    "official_form": "Form MV-24 (Notice of Security Interest / Sale)",
+    "reporting_deadline_days": 20,
+    "governing_statute": "Mont. Code Ann. § 61-3-220",
+    "online_filing_available": false
+  },
+  {
+    "code": "NE",
+    "state": "Nebraska",
+    "agency_name": "Nebraska Department of Motor Vehicles (DMV)",
+    "official_form": "Form DMV-06 (Notification of Vehicle Sale)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Neb. Rev. Stat. § 60-149",
+    "online_filing_available": true
+  },
+  {
+    "code": "NV",
+    "state": "Nevada",
+    "agency_name": "Nevada Department of Motor Vehicles (DMV)",
+    "official_form": "Form VP-104 (Bill of Sale & Release of Liability)",
+    "reporting_deadline_days": 5,
+    "governing_statute": "NRS 482.399",
+    "online_filing_available": true
+  },
+  {
+    "code": "NH",
+    "state": "New Hampshire",
+    "agency_name": "New Hampshire Division of Motor Vehicles (DMV)",
+    "official_form": "Form TDMV 22A (Notice of Sale)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "N.H. Rev. Stat. § 261:14",
+    "online_filing_available": false
+  },
+  {
+    "code": "NJ",
+    "state": "New Jersey",
+    "agency_name": "New Jersey Motor Vehicle Commission (NJMVC)",
+    "official_form": "NJMVC Universal Title Transfer Notice",
+    "reporting_deadline_days": 10,
+    "governing_statute": "N.J.S.A. 39:10-9",
+    "online_filing_available": true
+  },
+  {
+    "code": "NM",
+    "state": "New Mexico",
+    "agency_name": "New Mexico Motor Vehicle Division (MVD)",
+    "official_form": "Form MVD-10048 (Notice of Vehicle Sold)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "N.M. Stat. Ann. § 66-3-101",
+    "online_filing_available": true
+  },
+  {
+    "code": "NY",
+    "state": "New York",
+    "agency_name": "New York State Department of Motor Vehicles (NYSDMV)",
+    "official_form": "Form MV-912 (Vehicle Bill of Sale & Statement of Transaction)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "N.Y. Veh. & Traf. Law § 420",
+    "online_filing_available": true
+  },
+  {
+    "code": "NC",
+    "state": "North Carolina",
+    "agency_name": "North Carolina Division of Motor Vehicles (NCDMV)",
+    "official_form": "Form MVR-180 (Notice of Transfer of Vehicle)",
+    "reporting_deadline_days": 28,
+    "governing_statute": "N.C. Gen. Stat. § 20-72",
+    "online_filing_available": true
+  },
+  {
+    "code": "ND",
+    "state": "North Dakota",
+    "agency_name": "North Dakota Department of Transportation - Motor Vehicle Division",
+    "official_form": "Form SFN 2872 (Notice of Transfer of Vehicle)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "N.D. Cent. Code § 39-05-17",
+    "online_filing_available": true
+  },
+  {
+    "code": "OH",
+    "state": "Ohio",
+    "agency_name": "Ohio Bureau of Motor Vehicles (BMV)",
+    "official_form": "Form BMV 3774 (Customer Request to Cancel Vehicle Registration)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Ohio Rev. Code § 4505.03",
+    "online_filing_available": true
+  },
+  {
+    "code": "OK",
+    "state": "Oklahoma",
+    "agency_name": "Oklahoma Tax Commission - Motor Vehicle Division / Service Oklahoma",
+    "official_form": "Form 773 (Notice of Transfer of Ownership)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "47 Okla. Stat. § 1107",
+    "online_filing_available": true
+  },
+  {
+    "code": "OR",
+    "state": "Oregon",
+    "agency_name": "Oregon Driver and Motor Vehicle Services (DMV)",
+    "official_form": "Form 735-6890 (Notice of Sale or Transfer of a Vehicle)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "ORS 803.112",
+    "online_filing_available": true
+  },
+  {
+    "code": "PA",
+    "state": "Pennsylvania",
+    "agency_name": "Pennsylvania Department of Transportation (PennDOT)",
+    "official_form": "Form MV-4ST (Vehicle Sales and Use Tax Return / Transfer Record)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "75 Pa.C.S. § 1111",
+    "online_filing_available": false
+  },
+  {
+    "code": "RI",
+    "state": "Rhode Island",
+    "agency_name": "Rhode Island Division of Motor Vehicles (DMV)",
+    "official_form": "Form T-334 (Notice of Sale)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "R.I. Gen. Laws § 31-4-1",
+    "online_filing_available": true
+  },
+  {
+    "code": "SC",
+    "state": "South Carolina",
+    "agency_name": "South Carolina Department of Motor Vehicles (SCDMV)",
+    "official_form": "Form 416 (Notice of Vehicle Sold)",
+    "reporting_deadline_days": 45,
+    "governing_statute": "S.C. Code Ann. § 56-19-360",
+    "online_filing_available": true
+  },
+  {
+    "code": "SD",
+    "state": "South Dakota",
+    "agency_name": "South Dakota Department of Revenue - Motor Vehicle Division",
+    "official_form": "Form MV-2200 (Seller’s Report of Sale)",
+    "reporting_deadline_days": 45,
+    "governing_statute": "SDCL 32-3-26",
+    "online_filing_available": true
+  },
+  {
+    "code": "TN",
+    "state": "Tennessee",
+    "agency_name": "Tennessee Department of Revenue - Vehicle Services Division",
+    "official_form": "Form RV-F1315801 (Notice of Sale of a Motor Vehicle)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Tenn. Code Ann. § 55-4-101",
+    "online_filing_available": true
+  },
+  {
+    "code": "TX",
+    "state": "Texas",
+    "agency_name": "Texas Department of Motor Vehicles (TxDMV)",
+    "official_form": "Form VTR-346 (Texas Motor Vehicle Transfer Notification)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Tex. Transp. Code § 501.147",
+    "online_filing_available": true
+  },
+  {
+    "code": "UT",
+    "state": "Utah",
+    "agency_name": "Utah State Tax Commission - Motor Vehicle Division (DMV)",
+    "official_form": "Form TC-839 (Notice of Sale)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Utah Code § 41-1a-701",
+    "online_filing_available": true
+  },
+  {
+    "code": "VT",
+    "state": "Vermont",
+    "agency_name": "Vermont Department of Motor Vehicles (DMV)",
+    "official_form": "Form VD-119 (Vehicle Transfer & Tax Form)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "23 V.S.A. § 2023",
+    "online_filing_available": false
+  },
+  {
+    "code": "VA",
+    "state": "Virginia",
+    "agency_name": "Virginia Department of Motor Vehicles (DMV)",
+    "official_form": "Form SUT-1 (Vehicle Transfer Notification)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "Va. Code Ann. § 46.2-618",
+    "online_filing_available": true
+  },
+  {
+    "code": "WA",
+    "state": "Washington",
+    "agency_name": "Washington State Department of Licensing (DOL)",
+    "official_form": "Form TD-420-040 (Vehicle Report of Sale)",
+    "reporting_deadline_days": 5,
+    "governing_statute": "RCW 46.12.650",
+    "online_filing_available": true
+  },
+  {
+    "code": "WV",
+    "state": "West Virginia",
+    "agency_name": "West Virginia Division of Motor Vehicles (DMV)",
+    "official_form": "Form DMV-4-TR (Notice of Vehicle Transfer)",
+    "reporting_deadline_days": 10,
+    "governing_statute": "W. Va. Code § 17A-4-1",
+    "online_filing_available": false
+  },
+  {
+    "code": "WI",
+    "state": "Wisconsin",
+    "agency_name": "Wisconsin Department of Transportation (WisDOT)",
+    "official_form": "Form MV2459 (Seller’s Notification of Sale)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Wis. Stat. § 342.15",
+    "online_filing_available": true
+  },
+  {
+    "code": "WY",
+    "state": "Wyoming",
+    "agency_name": "Wyoming Department of Transportation (WYDOT)",
+    "official_form": "Form MV-600 (Notice of Sale)",
+    "reporting_deadline_days": 30,
+    "governing_statute": "Wyo. Stat. § 31-2-104",
+    "online_filing_available": false
+  }
+]

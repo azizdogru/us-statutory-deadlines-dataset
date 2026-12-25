@@ -1,0 +1,52 @@
+code,state,conveyance_statute,recording_statute,recorder_office,requires_witnesses,witness_count,common_transfer_tax_exemptions
+AL,Alabama,Ala. Code § 35-4-20,Ala. Code § 35-4-50,Judge of Probate,false,1,Gift transfer without consideration; Interspousal deed / Divorce decree; Transfer to revocable trust
+AK,Alaska,Alaska Stat. § 34.15.040,Alaska Stat. § 40.17.030,District Recorder's Office,false,0,Transfer without monetary consideration; Family division / Marriage dissolution
+AZ,Arizona,Ariz. Rev. Stat. § 33-401,Ariz. Rev. Stat. § 11-468,County Recorder,false,0,ARS 11-1134B3: Nominal consideration; Gift between family members; Trust transfer
+AR,Arkansas,Ark. Code § 18-12-102,Ark. Code § 14-15-402,Circuit Clerk & Ex-Officio Recorder,false,0,Gift deed; Divorce property settlement
+CA,California,Cal. Civ. Code § 1092,Cal. Gov. Code § 27361.6,County Recorder,false,0,R&T Code 11911: Interspousal transfer / Dissolution of marriage; Gift deed without consideration; Transfer into living trust
+CO,Colorado,Colo. Rev. Stat. § 38-30-116,Colo. Rev. Stat. § 30-10-406,County Clerk and Recorder,false,0,Documentary fee exempt under CRS 39-13-104; Gift or consideration under $500
+CT,Connecticut,Conn. Gen. Stat. § 47-5,Conn. Gen. Stat. § 7-24,Town Clerk,true,2,CGS 12-498: Transfer between spouses; Transfer without consideration
+DE,Delaware,25 Del. C. § 121,9 Del. C. § 9605,Recorder of Deeds,false,0,Transfer between spouses or parent/child; Transfer into revocable trust
+DC,District of Columbia,D.C. Code § 42-601,D.C. Code § 42-401,Recorder of Deeds,false,0,Exempt under DC Code 42-1102: Domestic partnership / Interspousal; Revocable trust transfer
+FL,Florida,Fla. Stat. § 689.02,Fla. Stat. § 695.26,Clerk of the Circuit Court & Comptroller,true,2,FL Stat 201.02: Non-homestead unencumbered gift; Marital dissolution transfer
+GA,Georgia,O.C.G.A. § 44-5-30,O.C.G.A. § 44-2-1,Clerk of Superior Court,true,2,OCGA 48-6-2: Gift transfer; Deed between spouses incident to divorce
+HI,Hawaii,Haw. Rev. Stat. § 502-41,Haw. Rev. Stat. § 502-31,Bureau of Conveyances,false,0,HRS 247-3: Transfer without consideration; Interspousal conveyance
+ID,Idaho,Idaho Code § 55-601,Idaho Code § 31-2402,County Recorder,false,0,Gift transfer; Transfer incident to divorce
+IL,Illinois,765 ILCS 5/10,55 ILCS 5/3-5018,County Recorder of Deeds,false,0,35 ILCS 200/31-45(e): Transfer between spouses / divorce; Gift transfer under $100 consideration
+IN,Indiana,Ind. Code § 32-17-1-1,Ind. Code § 36-2-11-8,County Recorder,false,0,IC 6-1.1-5.5: Transfer without valuable consideration; Transfer to living trust
+IA,Iowa,Iowa Code § 558.19,Iowa Code § 331.606B,County Recorder,false,0,Iowa Code 428A.2: Deed between spouses; Gift conveyance
+KS,Kansas,Kan. Stat. § 58-2204,Kan. Stat. § 58-2221,Register of Deeds,false,0,KSA 79-1437e: Gift or nominal consideration; Divorce decree partition
+KY,Kentucky,Ky. Rev. Stat. § 382.110,Ky. Rev. Stat. § 382.135,County Clerk,false,0,KRS 142.050(7): Transfer between husband and wife; Gift transfer
+LA,Louisiana,La. Civ. Code art. 1839,La. Rev. Stat. § 9:2721,Clerk of Court & Recorder of Mortgages,true,2,Transfer without consideration; Partition of community property
+ME,Maine,Me. Rev. Stat. tit. 33 § 765,Me. Rev. Stat. tit. 33 § 651,Registry of Deeds,false,0,36 MRS 4641-C: Transfer between spouses / divorce decree; Gift transfer
+MD,Maryland,Md. Real Prop. Code § 4-101,Md. Real Prop. Code § 3-104,Clerk of the Circuit Court,false,0,Tax-Property § 12-108(c): Interspousal or relative transfer; Transfer without debt or consideration
+MA,Massachusetts,Mass. Gen. Laws ch. 183 § 11,Mass. Gen. Laws ch. 36 § 14,Registry of Deeds,false,0,MGL c. 64D § 1: Consideration of $100 or less; Divorce judgment division
+MI,Michigan,Mich. Comp. Laws § 565.152,Mich. Comp. Laws § 565.201,Register of Deeds,false,0,MCL 207.505(a): Value of consideration less than $100; Transfer between spouses in divorce
+MN,Minnesota,Minn. Stat. § 507.07,Minn. Stat. § 507.093,County Recorder / Registrar of Titles,false,0,Minn. Stat. 287.22: Transfer between spouses / decree; Gift conveyance
+MS,Mississippi,Miss. Code § 89-1-29,Miss. Code § 89-5-1,Chancery Clerk,false,0,Transfer without consideration; Interspousal transfer
+MO,Missouri,Mo. Rev. Stat. § 442.020,Mo. Rev. Stat. § 59.310,Recorder of Deeds,false,0,Transfer without valuable consideration; Trust conveyance
+MT,Montana,Mont. Code § 70-20-103,Mont. Code § 7-4-2613,Clerk and Recorder,false,0,MCA 15-7-307: Transfer between husband and wife; Gift transfer
+NE,Nebraska,Neb. Rev. Stat. § 76-205,Neb. Rev. Stat. § 23-1503,Register of Deeds,false,0,Neb. Rev. Stat. 76-902: Interspousal transfer / divorce; Transfer to revocable trust
+NV,Nevada,Nev. Rev. Stat. § 111.105,Nev. Rev. Stat. § 247.110,County Recorder,false,0,NRS 375.090(1): Mere change of identity or form; Transfer between spouses / divorce
+NH,New Hampshire,N.H. Rev. Stat. § 477:7,N.H. Rev. Stat. § 478:4,Registry of Deeds,false,0,RSA 78-B:2: Non-contractual transfer / gift; Divorce property division
+NJ,New Jersey,N.J. Stat. § 46:3-13,N.J. Stat. § 46:26A-3,County Clerk / Register of Deeds,false,0,NJSA 46:15-10(a): Consideration of less than $100; Transfer between spouses / divorce
+NM,New Mexico,N.M. Stat. § 47-1-44,N.M. Stat. § 14-8-4,County Clerk,false,0,Transfer without consideration; Interspousal deed
+NY,New York,N.Y. Real Prop. Law § 258 (Sched. G),N.Y. Real Prop. Law § 333,County Clerk / City Register,false,0,Tax Law § 1405: Conveyance without consideration (gift); Transfer incident to divorce
+NC,North Carolina,N.C. Gen. Stat. § 39-1,N.C. Gen. Stat. § 161-14,Register of Deeds,false,0,NCGS 105-228.29: Transfer by gift or under will; Transfer between spouses
+ND,North Dakota,N.D. Cent. Code § 47-10-05,N.D. Cent. Code § 11-18-05,County Recorder,false,0,NDCC 11-18-02.2: Gift transfer; Divorce property division
+OH,Ohio,Ohio Rev. Code § 5302.11,Ohio Rev. Code § 317.08,County Recorder,false,0,ORC 319.54(G)(3): Transfer between spouses / divorce; Gift transfer without payment
+OK,Oklahoma,16 O.S. § 41,19 O.S. § 286,County Clerk,false,0,68 O.S. § 3202: Deed without consideration / gift; Interspousal transfer
+OR,Oregon,Or. Rev. Stat. § 93.865,Or. Rev. Stat. § 205.130,County Clerk,false,0,Transfer without monetary consideration; Interspousal transfer
+PA,Pennsylvania,21 P.S. § 7,16 P.S. § 9751,Recorder of Deeds,false,0,72 P.S. § 8102-C.3: Transfer between husband and wife; Transfer between parent and child
+RI,Rhode Island,R.I. Gen. Laws § 34-11-2,R.I. Gen. Laws § 34-13-1,Recorder of Deeds / Town Clerk,false,0,RIGL 44-25-2: Consideration of $100 or less; Transfer incident to divorce
+SC,South Carolina,S.C. Code § 27-7-10,S.C. Code § 30-5-30,Register of Deeds / Clerk of Court,true,2,SC Code 12-24-40: Value of realty less than $100; Transfer between spouses / divorce
+SD,South Dakota,S.D. Codified Laws § 43-25-11,S.D. Codified Laws § 7-9-1,Register of Deeds,false,0,SDCL 43-4-22: Transfer between spouses / divorce; Gift transfer
+TN,Tennessee,Tenn. Code § 66-5-103,Tenn. Code § 66-24-101,County Register of Deeds,false,0,TCA 67-4-409: Transfer between spouses / divorce decree; Gift conveyance
+TX,Texas,Tex. Prop. Code § 5.022,Tex. Prop. Code § 11.003,County Clerk,false,0,No state transfer tax applies in Texas; Transfer between spouses / partition of community property; Transfer to living trust
+UT,Utah,Utah Code § 57-1-13,Utah Code § 17-21-20,County Recorder,false,0,Utah Code 59-12-104: Gift transfer; Interspousal deed
+VT,Vermont,Vt. Stat. tit. 27 § 341,Vt. Stat. tit. 24 § 1154,Town Clerk,false,0,32 VSA 9603: Transfer between spouses / divorce; Gift transfer
+VA,Virginia,Va. Code § 55.1-300,Va. Code § 17.1-223,Clerk of the Circuit Court,false,0,Va. Code 58.1-811: Transfer between spouses / divorce decree; Gift without consideration
+WA,Washington,Wash. Rev. Code § 64.04.050,Wash. Rev. Code § 65.04.045,County Auditor / Recorder,false,0,WAC 458-61A-201: Gift transfer without consideration; WAC 458-61A-203: Transfer pursuant to divorce settlement
+WV,West Virginia,W. Va. Code § 36-3-5,W. Va. Code § 39-1-2,County Clerk,false,0,WV Code 11-22-1: Transfer between husband and wife; Gift transfer
+WI,Wisconsin,Wis. Stat. § 706.10,Wis. Stat. § 59.43,Register of Deeds,false,0,Wis. Stat. 77.25(8): Transfer between spouses / divorce judgment; Gift transfer
+WY,Wyoming,Wyo. Stat. § 34-2-104,Wyo. Stat. § 18-3-401,County Clerk,false,0,Transfer without monetary consideration; Interspousal deed

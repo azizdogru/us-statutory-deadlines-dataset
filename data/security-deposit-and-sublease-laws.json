@@ -1,0 +1,461 @@
+[
+  {
+    "code": "AL",
+    "state": "Alabama",
+    "deposit_return_days": 60,
+    "deposit_limit": "1 Month Rent",
+    "deposit_statute": "Ala. Code § 35-9A-201",
+    "sublease_statute": "Ala. Code § 35-9A-101",
+    "landlord_consent_rule": "Master lease specifies sublease conditions."
+  },
+  {
+    "code": "AK",
+    "state": "Alaska",
+    "deposit_return_days": 14,
+    "deposit_limit": "2 Months Rent",
+    "deposit_statute": "AS § 34.03.070",
+    "sublease_statute": "Alaska Stat. § 34.03.010",
+    "landlord_consent_rule": "Subletting requires landlord consent under Uniform Residential Landlord and Tenant Act."
+  },
+  {
+    "code": "AZ",
+    "state": "Arizona",
+    "deposit_return_days": 14,
+    "deposit_limit": "1.5 Months Rent",
+    "deposit_statute": "A.R.S. § 33-1321",
+    "sublease_statute": "Ariz. Rev. Stat. § 33-1314",
+    "landlord_consent_rule": "Subletting terms controlled by master agreement."
+  },
+  {
+    "code": "AR",
+    "state": "Arkansas",
+    "deposit_return_days": 60,
+    "deposit_limit": "2 Months Rent",
+    "deposit_statute": "Ark. Code § 18-16-305",
+    "sublease_statute": "Ark. Code § 18-17-101",
+    "landlord_consent_rule": "Master lease specifies assignment covenants."
+  },
+  {
+    "code": "CA",
+    "state": "California",
+    "deposit_return_days": 21,
+    "deposit_limit": "1 Month Rent (AB 12)",
+    "deposit_statute": "Cal. Civ. Code § 1950.5",
+    "sublease_statute": "Cal. Civ. Code § 1951.4",
+    "landlord_consent_rule": "Lease may require written landlord consent. If lease is silent, subletting is permitted."
+  },
+  {
+    "code": "CO",
+    "state": "Colorado",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "C.R.S. § 38-12-103",
+    "sublease_statute": "Colo. Rev. Stat. § 38-12-103",
+    "landlord_consent_rule": "Subletting requires landlord permission if specified in lease."
+  },
+  {
+    "code": "CT",
+    "state": "Connecticut",
+    "deposit_return_days": 30,
+    "deposit_limit": "2 Months Rent (1 Mo if 62+)",
+    "deposit_statute": "C.G.S. § 47a-21",
+    "sublease_statute": "Conn. Gen. Stat. § 47a-1",
+    "landlord_consent_rule": "Sublease covenants governed by master lease."
+  },
+  {
+    "code": "DE",
+    "state": "Delaware",
+    "deposit_return_days": 20,
+    "deposit_limit": "1 Month Rent (1+ Yr Lease)",
+    "deposit_statute": "25 Del. C. § 5514",
+    "sublease_statute": "25 Del. C. § 5101",
+    "landlord_consent_rule": "Landlord consent cannot be unreasonably withheld under Delaware Code."
+  },
+  {
+    "code": "DC",
+    "state": "District of Columbia",
+    "deposit_return_days": 45,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "14 DCMR § 309",
+    "sublease_statute": "D.C. Code § 42-3501.01",
+    "landlord_consent_rule": "Subletting governed by lease and DC tenant protection laws."
+  },
+  {
+    "code": "FL",
+    "state": "Florida",
+    "deposit_return_days": 15,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "Fla. Stat. § 83.49",
+    "sublease_statute": "Fla. Stat. § 83.56",
+    "landlord_consent_rule": "Subletting governed strictly by the terms of the master lease agreement."
+  },
+  {
+    "code": "GA",
+    "state": "Georgia",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "O.C.G.A. § 44-7-34",
+    "sublease_statute": "O.C.G.A. § 44-7-1",
+    "landlord_consent_rule": "Subletting without landlord consent creates a tenant at sufferance."
+  },
+  {
+    "code": "HI",
+    "state": "Hawaii",
+    "deposit_return_days": 14,
+    "deposit_limit": "1 Month Rent",
+    "deposit_statute": "HRS § 521-44",
+    "sublease_statute": "Haw. Rev. Stat. § 521-1",
+    "landlord_consent_rule": "Subletting governed by landlord agreement."
+  },
+  {
+    "code": "ID",
+    "state": "Idaho",
+    "deposit_return_days": 21,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "Idaho Code § 6-321",
+    "sublease_statute": "Idaho Code § 6-301",
+    "landlord_consent_rule": "Subletting terms subject to contract terms."
+  },
+  {
+    "code": "IL",
+    "state": "Illinois",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "765 ILCS 710/1",
+    "sublease_statute": "765 ILCS 705",
+    "landlord_consent_rule": "In Chicago and Illinois, landlord cannot unreasonably withhold consent to sublease."
+  },
+  {
+    "code": "IN",
+    "state": "Indiana",
+    "deposit_return_days": 45,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "IC § 32-31-3-12",
+    "sublease_statute": "Ind. Code § 32-31-1-1",
+    "landlord_consent_rule": "Subletting subject to master lease contract terms."
+  },
+  {
+    "code": "IA",
+    "state": "Iowa",
+    "deposit_return_days": 30,
+    "deposit_limit": "2 Months Rent",
+    "deposit_statute": "Iowa Code § 562A.12",
+    "sublease_statute": "Iowa Code § 562A.1",
+    "landlord_consent_rule": "Sublease terms governed by rental agreement."
+  },
+  {
+    "code": "KS",
+    "state": "Kansas",
+    "deposit_return_days": 30,
+    "deposit_limit": "1 Month Unfurnished (1.5 Mo Furnished)",
+    "deposit_statute": "KSA § 58-2550",
+    "sublease_statute": "Kan. Stat. § 58-2540",
+    "landlord_consent_rule": "Sublease subject to master lease rules."
+  },
+  {
+    "code": "KY",
+    "state": "Kentucky",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "KRS § 383.580",
+    "sublease_statute": "Ky. Rev. Stat. § 383.505",
+    "landlord_consent_rule": "URLTA rules apply where adopted by locality."
+  },
+  {
+    "code": "LA",
+    "state": "Louisiana",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "La. R.S. § 9:3251",
+    "sublease_statute": "La. Civ. Code art. 2713",
+    "landlord_consent_rule": "Lessee has the right to sublease unless that right is expressly withheld in the lease."
+  },
+  {
+    "code": "ME",
+    "state": "Maine",
+    "deposit_return_days": 30,
+    "deposit_limit": "2 Months Rent",
+    "deposit_statute": "14 MRS § 6033",
+    "sublease_statute": "Me. Rev. Stat. tit. 14 § 6001",
+    "landlord_consent_rule": "Sublease rights governed by master lease."
+  },
+  {
+    "code": "MD",
+    "state": "Maryland",
+    "deposit_return_days": 45,
+    "deposit_limit": "2 Months Rent",
+    "deposit_statute": "RP § 8-203",
+    "sublease_statute": "Md. Code Real Prop. § 8-208",
+    "landlord_consent_rule": "Sublease terms govern subject to landlord written consent."
+  },
+  {
+    "code": "MA",
+    "state": "Massachusetts",
+    "deposit_return_days": 30,
+    "deposit_limit": "1 Month Rent",
+    "deposit_statute": "M.G.L. c. 186 § 15B",
+    "sublease_statute": "Mass. Gen. Laws ch. 186 § 15B",
+    "landlord_consent_rule": "Subletting permitted unless explicitly prohibited by master lease."
+  },
+  {
+    "code": "MI",
+    "state": "Michigan",
+    "deposit_return_days": 30,
+    "deposit_limit": "1.5 Months Rent",
+    "deposit_statute": "MCL § 554.609",
+    "sublease_statute": "Mich. Comp. Laws § 554.601",
+    "landlord_consent_rule": "Landlord consent required if designated in rental contract."
+  },
+  {
+    "code": "MN",
+    "state": "Minnesota",
+    "deposit_return_days": 21,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "Minn. Stat. § 504B.178",
+    "sublease_statute": "Minn. Stat. § 504B.001",
+    "landlord_consent_rule": "Subletting governed by written lease covenants."
+  },
+  {
+    "code": "MS",
+    "state": "Mississippi",
+    "deposit_return_days": 45,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "Miss. Code § 89-8-21",
+    "sublease_statute": "Miss. Code § 89-8-1",
+    "landlord_consent_rule": "Subletting governed by landlord approval."
+  },
+  {
+    "code": "MO",
+    "state": "Missouri",
+    "deposit_return_days": 30,
+    "deposit_limit": "2 Months Rent",
+    "deposit_statute": "RSMo § 535.300",
+    "sublease_statute": "Mo. Rev. Stat. § 441.030",
+    "landlord_consent_rule": "No tenant may assign or transfer lease of less than 2 years without written landlord consent."
+  },
+  {
+    "code": "MT",
+    "state": "Montana",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "MCA § 70-25-202",
+    "sublease_statute": "Mont. Code § 70-24-101",
+    "landlord_consent_rule": "Subletting terms controlled by rental contract."
+  },
+  {
+    "code": "NE",
+    "state": "Nebraska",
+    "deposit_return_days": 14,
+    "deposit_limit": "1 Month Rent (1.25 Mo for Pets)",
+    "deposit_statute": "Neb. Rev. Stat. § 76-1416",
+    "sublease_statute": "Neb. Rev. Stat. § 76-1401",
+    "landlord_consent_rule": "Tenant may sublet with landlord approval."
+  },
+  {
+    "code": "NV",
+    "state": "Nevada",
+    "deposit_return_days": 30,
+    "deposit_limit": "3 Months Rent",
+    "deposit_statute": "NRS § 118A.242",
+    "sublease_statute": "Nev. Rev. Stat. § 118A.010",
+    "landlord_consent_rule": "Subletting controlled by lease agreement terms."
+  },
+  {
+    "code": "NH",
+    "state": "New Hampshire",
+    "deposit_return_days": 30,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "RSA § 540-A:7",
+    "sublease_statute": "N.H. Rev. Stat. § 540:1",
+    "landlord_consent_rule": "Subletting governed by lease covenants."
+  },
+  {
+    "code": "NJ",
+    "state": "New Jersey",
+    "deposit_return_days": 30,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "N.J.S.A. § 46:8-21.1",
+    "sublease_statute": "N.J. Stat. § 2A:18-53",
+    "landlord_consent_rule": "Sublease restrictions strictly enforced pursuant to lease terms."
+  },
+  {
+    "code": "NM",
+    "state": "New Mexico",
+    "deposit_return_days": 30,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "NMSA § 47-8-18",
+    "sublease_statute": "N.M. Stat. § 47-8-1",
+    "landlord_consent_rule": "Rental agreement controls subletting rights."
+  },
+  {
+    "code": "NY",
+    "state": "New York",
+    "deposit_return_days": 14,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "N.Y. GOL § 7-108",
+    "sublease_statute": "N.Y. Real Prop. Law § 226-b",
+    "landlord_consent_rule": "Tenants in buildings with 4+ units have statutory right to sublease with landlord consent, which cannot be unreasonably withheld."
+  },
+  {
+    "code": "NC",
+    "state": "North Carolina",
+    "deposit_return_days": 30,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "N.C.G.S. § 42-52",
+    "sublease_statute": "N.C. Gen. Stat. § 42-42",
+    "landlord_consent_rule": "Subletting requires consent if lease clause prohibits assignment."
+  },
+  {
+    "code": "ND",
+    "state": "North Dakota",
+    "deposit_return_days": 30,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "NDCC § 47-16-07.1",
+    "sublease_statute": "N.D. Cent. Code § 47-16-01",
+    "landlord_consent_rule": "Subletting governed by lease agreement."
+  },
+  {
+    "code": "OH",
+    "state": "Ohio",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "R.C. § 5321.16",
+    "sublease_statute": "Ohio Rev. Code § 5321.05",
+    "landlord_consent_rule": "Tenant may sublet unless lease explicitly restricts."
+  },
+  {
+    "code": "OK",
+    "state": "Oklahoma",
+    "deposit_return_days": 45,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "41 O.S. § 115",
+    "sublease_statute": "41 O.S. § 101",
+    "landlord_consent_rule": "Subletting requires consent if specified in contract."
+  },
+  {
+    "code": "OR",
+    "state": "Oregon",
+    "deposit_return_days": 31,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "ORS § 90.300",
+    "sublease_statute": "Or. Rev. Stat. § 90.100",
+    "landlord_consent_rule": "Landlord consent requirements strictly enforced."
+  },
+  {
+    "code": "PA",
+    "state": "Pennsylvania",
+    "deposit_return_days": 30,
+    "deposit_limit": "2 Months Rent (1st yr), 1 Mo (2nd+ yr)",
+    "deposit_statute": "68 P.S. § 250.512",
+    "sublease_statute": "68 P.S. § 250.501",
+    "landlord_consent_rule": "Master lease governs assignment and sublet rights."
+  },
+  {
+    "code": "RI",
+    "state": "Rhode Island",
+    "deposit_return_days": 20,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "RIGL § 34-18-19",
+    "sublease_statute": "R.I. Gen. Laws § 34-18-1",
+    "landlord_consent_rule": "Sublease subject to landlord written consent."
+  },
+  {
+    "code": "SC",
+    "state": "South Carolina",
+    "deposit_return_days": 30,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "SC Code § 27-40-410",
+    "sublease_statute": "S.C. Code § 27-40-10",
+    "landlord_consent_rule": "Subletting controlled by landlord agreement."
+  },
+  {
+    "code": "SD",
+    "state": "South Dakota",
+    "deposit_return_days": 14,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "SDCL § 43-32-24",
+    "sublease_statute": "S.D. Codified Laws § 43-32-1",
+    "landlord_consent_rule": "Master lease specifies subletting rules."
+  },
+  {
+    "code": "TN",
+    "state": "Tennessee",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "TCA § 66-28-301",
+    "sublease_statute": "Tenn. Code § 66-28-505",
+    "landlord_consent_rule": "URLTA guidelines govern subletting and tenant obligations."
+  },
+  {
+    "code": "TX",
+    "state": "Texas",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "Tex. Prop. Code § 92.103",
+    "sublease_statute": "Tex. Prop. Code § 91.005",
+    "landlord_consent_rule": "Subletting without prior landlord consent is prohibited by state statute even if lease is silent."
+  },
+  {
+    "code": "UT",
+    "state": "Utah",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "Utah Code § 57-17-3",
+    "sublease_statute": "Utah Code § 78B-6-801",
+    "landlord_consent_rule": "Subletting without permission may trigger unlawful detainer."
+  },
+  {
+    "code": "VT",
+    "state": "Vermont",
+    "deposit_return_days": 14,
+    "deposit_limit": "No Statutory Limit (Local limits e.g. Burlington)",
+    "deposit_statute": "9 V.S.A. § 4461",
+    "sublease_statute": "Vt. Stat. tit. 9 § 4451",
+    "landlord_consent_rule": "Sublease terms controlled by written contract."
+  },
+  {
+    "code": "VA",
+    "state": "Virginia",
+    "deposit_return_days": 45,
+    "deposit_limit": "2 Months Rent",
+    "deposit_statute": "Va. Code § 55.1-1226",
+    "sublease_statute": "Va. Code § 55.1-1204",
+    "landlord_consent_rule": "VRLTA rules govern sublease rights and landlord consent protocols."
+  },
+  {
+    "code": "WA",
+    "state": "Washington",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "RCW 59.18.280",
+    "sublease_statute": "Wash. Rev. Code § 59.18",
+    "landlord_consent_rule": "Sublease terms governed by written master lease agreement."
+  },
+  {
+    "code": "WV",
+    "state": "West Virginia",
+    "deposit_return_days": 60,
+    "deposit_limit": "See state statute",
+    "deposit_statute": "W. Va. Code § 37-6A-2",
+    "sublease_statute": "W. Va. Code § 37-6-1",
+    "landlord_consent_rule": "Master lease controls sublease rights."
+  },
+  {
+    "code": "WI",
+    "state": "Wisconsin",
+    "deposit_return_days": 21,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "ATCP § 134.06",
+    "sublease_statute": "Wis. Stat. § 704.09",
+    "landlord_consent_rule": "Sublease permitted unless prohibited in master lease."
+  },
+  {
+    "code": "WY",
+    "state": "Wyoming",
+    "deposit_return_days": 30,
+    "deposit_limit": "No Statutory Limit",
+    "deposit_statute": "W.S. § 1-21-1208",
+    "sublease_statute": "Wyo. Stat. § 1-21-1201",
+    "landlord_consent_rule": "Subletting subject to master lease contract."
+  }
+]

@@ -1,0 +1,669 @@
+[
+  {
+    "code": "AL",
+    "state": "Alabama",
+    "conveyance_statute": "Ala. Code § 35-4-20",
+    "recording_statute": "Ala. Code § 35-4-50",
+    "recorder_office": "Judge of Probate",
+    "requires_witnesses": false,
+    "witness_count": 1,
+    "common_transfer_tax_exemptions": [
+      "Gift transfer without consideration",
+      "Interspousal deed / Divorce decree",
+      "Transfer to revocable trust"
+    ]
+  },
+  {
+    "code": "AK",
+    "state": "Alaska",
+    "conveyance_statute": "Alaska Stat. § 34.15.040",
+    "recording_statute": "Alaska Stat. § 40.17.030",
+    "recorder_office": "District Recorder's Office",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Transfer without monetary consideration",
+      "Family division / Marriage dissolution"
+    ]
+  },
+  {
+    "code": "AZ",
+    "state": "Arizona",
+    "conveyance_statute": "Ariz. Rev. Stat. § 33-401",
+    "recording_statute": "Ariz. Rev. Stat. § 11-468",
+    "recorder_office": "County Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "ARS 11-1134B3: Nominal consideration",
+      "Gift between family members",
+      "Trust transfer"
+    ]
+  },
+  {
+    "code": "AR",
+    "state": "Arkansas",
+    "conveyance_statute": "Ark. Code § 18-12-102",
+    "recording_statute": "Ark. Code § 14-15-402",
+    "recorder_office": "Circuit Clerk & Ex-Officio Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Gift deed",
+      "Divorce property settlement"
+    ]
+  },
+  {
+    "code": "CA",
+    "state": "California",
+    "conveyance_statute": "Cal. Civ. Code § 1092",
+    "recording_statute": "Cal. Gov. Code § 27361.6",
+    "recorder_office": "County Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "R&T Code 11911: Interspousal transfer / Dissolution of marriage",
+      "Gift deed without consideration",
+      "Transfer into living trust"
+    ]
+  },
+  {
+    "code": "CO",
+    "state": "Colorado",
+    "conveyance_statute": "Colo. Rev. Stat. § 38-30-116",
+    "recording_statute": "Colo. Rev. Stat. § 30-10-406",
+    "recorder_office": "County Clerk and Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Documentary fee exempt under CRS 39-13-104",
+      "Gift or consideration under $500"
+    ]
+  },
+  {
+    "code": "CT",
+    "state": "Connecticut",
+    "conveyance_statute": "Conn. Gen. Stat. § 47-5",
+    "recording_statute": "Conn. Gen. Stat. § 7-24",
+    "recorder_office": "Town Clerk",
+    "requires_witnesses": true,
+    "witness_count": 2,
+    "common_transfer_tax_exemptions": [
+      "CGS 12-498: Transfer between spouses",
+      "Transfer without consideration"
+    ]
+  },
+  {
+    "code": "DE",
+    "state": "Delaware",
+    "conveyance_statute": "25 Del. C. § 121",
+    "recording_statute": "9 Del. C. § 9605",
+    "recorder_office": "Recorder of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Transfer between spouses or parent/child",
+      "Transfer into revocable trust"
+    ]
+  },
+  {
+    "code": "DC",
+    "state": "District of Columbia",
+    "conveyance_statute": "D.C. Code § 42-601",
+    "recording_statute": "D.C. Code § 42-401",
+    "recorder_office": "Recorder of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Exempt under DC Code 42-1102: Domestic partnership / Interspousal",
+      "Revocable trust transfer"
+    ]
+  },
+  {
+    "code": "FL",
+    "state": "Florida",
+    "conveyance_statute": "Fla. Stat. § 689.02",
+    "recording_statute": "Fla. Stat. § 695.26",
+    "recorder_office": "Clerk of the Circuit Court & Comptroller",
+    "requires_witnesses": true,
+    "witness_count": 2,
+    "common_transfer_tax_exemptions": [
+      "FL Stat 201.02: Non-homestead unencumbered gift",
+      "Marital dissolution transfer"
+    ]
+  },
+  {
+    "code": "GA",
+    "state": "Georgia",
+    "conveyance_statute": "O.C.G.A. § 44-5-30",
+    "recording_statute": "O.C.G.A. § 44-2-1",
+    "recorder_office": "Clerk of Superior Court",
+    "requires_witnesses": true,
+    "witness_count": 2,
+    "common_transfer_tax_exemptions": [
+      "OCGA 48-6-2: Gift transfer",
+      "Deed between spouses incident to divorce"
+    ]
+  },
+  {
+    "code": "HI",
+    "state": "Hawaii",
+    "conveyance_statute": "Haw. Rev. Stat. § 502-41",
+    "recording_statute": "Haw. Rev. Stat. § 502-31",
+    "recorder_office": "Bureau of Conveyances",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "HRS 247-3: Transfer without consideration",
+      "Interspousal conveyance"
+    ]
+  },
+  {
+    "code": "ID",
+    "state": "Idaho",
+    "conveyance_statute": "Idaho Code § 55-601",
+    "recording_statute": "Idaho Code § 31-2402",
+    "recorder_office": "County Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Gift transfer",
+      "Transfer incident to divorce"
+    ]
+  },
+  {
+    "code": "IL",
+    "state": "Illinois",
+    "conveyance_statute": "765 ILCS 5/10",
+    "recording_statute": "55 ILCS 5/3-5018",
+    "recorder_office": "County Recorder of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "35 ILCS 200/31-45(e): Transfer between spouses / divorce",
+      "Gift transfer under $100 consideration"
+    ]
+  },
+  {
+    "code": "IN",
+    "state": "Indiana",
+    "conveyance_statute": "Ind. Code § 32-17-1-1",
+    "recording_statute": "Ind. Code § 36-2-11-8",
+    "recorder_office": "County Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "IC 6-1.1-5.5: Transfer without valuable consideration",
+      "Transfer to living trust"
+    ]
+  },
+  {
+    "code": "IA",
+    "state": "Iowa",
+    "conveyance_statute": "Iowa Code § 558.19",
+    "recording_statute": "Iowa Code § 331.606B",
+    "recorder_office": "County Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Iowa Code 428A.2: Deed between spouses",
+      "Gift conveyance"
+    ]
+  },
+  {
+    "code": "KS",
+    "state": "Kansas",
+    "conveyance_statute": "Kan. Stat. § 58-2204",
+    "recording_statute": "Kan. Stat. § 58-2221",
+    "recorder_office": "Register of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "KSA 79-1437e: Gift or nominal consideration",
+      "Divorce decree partition"
+    ]
+  },
+  {
+    "code": "KY",
+    "state": "Kentucky",
+    "conveyance_statute": "Ky. Rev. Stat. § 382.110",
+    "recording_statute": "Ky. Rev. Stat. § 382.135",
+    "recorder_office": "County Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "KRS 142.050(7): Transfer between husband and wife",
+      "Gift transfer"
+    ]
+  },
+  {
+    "code": "LA",
+    "state": "Louisiana",
+    "conveyance_statute": "La. Civ. Code art. 1839",
+    "recording_statute": "La. Rev. Stat. § 9:2721",
+    "recorder_office": "Clerk of Court & Recorder of Mortgages",
+    "requires_witnesses": true,
+    "witness_count": 2,
+    "common_transfer_tax_exemptions": [
+      "Transfer without consideration",
+      "Partition of community property"
+    ]
+  },
+  {
+    "code": "ME",
+    "state": "Maine",
+    "conveyance_statute": "Me. Rev. Stat. tit. 33 § 765",
+    "recording_statute": "Me. Rev. Stat. tit. 33 § 651",
+    "recorder_office": "Registry of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "36 MRS 4641-C: Transfer between spouses / divorce decree",
+      "Gift transfer"
+    ]
+  },
+  {
+    "code": "MD",
+    "state": "Maryland",
+    "conveyance_statute": "Md. Real Prop. Code § 4-101",
+    "recording_statute": "Md. Real Prop. Code § 3-104",
+    "recorder_office": "Clerk of the Circuit Court",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Tax-Property § 12-108(c): Interspousal or relative transfer",
+      "Transfer without debt or consideration"
+    ]
+  },
+  {
+    "code": "MA",
+    "state": "Massachusetts",
+    "conveyance_statute": "Mass. Gen. Laws ch. 183 § 11",
+    "recording_statute": "Mass. Gen. Laws ch. 36 § 14",
+    "recorder_office": "Registry of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "MGL c. 64D § 1: Consideration of $100 or less",
+      "Divorce judgment division"
+    ]
+  },
+  {
+    "code": "MI",
+    "state": "Michigan",
+    "conveyance_statute": "Mich. Comp. Laws § 565.152",
+    "recording_statute": "Mich. Comp. Laws § 565.201",
+    "recorder_office": "Register of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "MCL 207.505(a): Value of consideration less than $100",
+      "Transfer between spouses in divorce"
+    ]
+  },
+  {
+    "code": "MN",
+    "state": "Minnesota",
+    "conveyance_statute": "Minn. Stat. § 507.07",
+    "recording_statute": "Minn. Stat. § 507.093",
+    "recorder_office": "County Recorder / Registrar of Titles",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Minn. Stat. 287.22: Transfer between spouses / decree",
+      "Gift conveyance"
+    ]
+  },
+  {
+    "code": "MS",
+    "state": "Mississippi",
+    "conveyance_statute": "Miss. Code § 89-1-29",
+    "recording_statute": "Miss. Code § 89-5-1",
+    "recorder_office": "Chancery Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Transfer without consideration",
+      "Interspousal transfer"
+    ]
+  },
+  {
+    "code": "MO",
+    "state": "Missouri",
+    "conveyance_statute": "Mo. Rev. Stat. § 442.020",
+    "recording_statute": "Mo. Rev. Stat. § 59.310",
+    "recorder_office": "Recorder of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Transfer without valuable consideration",
+      "Trust conveyance"
+    ]
+  },
+  {
+    "code": "MT",
+    "state": "Montana",
+    "conveyance_statute": "Mont. Code § 70-20-103",
+    "recording_statute": "Mont. Code § 7-4-2613",
+    "recorder_office": "Clerk and Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "MCA 15-7-307: Transfer between husband and wife",
+      "Gift transfer"
+    ]
+  },
+  {
+    "code": "NE",
+    "state": "Nebraska",
+    "conveyance_statute": "Neb. Rev. Stat. § 76-205",
+    "recording_statute": "Neb. Rev. Stat. § 23-1503",
+    "recorder_office": "Register of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Neb. Rev. Stat. 76-902: Interspousal transfer / divorce",
+      "Transfer to revocable trust"
+    ]
+  },
+  {
+    "code": "NV",
+    "state": "Nevada",
+    "conveyance_statute": "Nev. Rev. Stat. § 111.105",
+    "recording_statute": "Nev. Rev. Stat. § 247.110",
+    "recorder_office": "County Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "NRS 375.090(1): Mere change of identity or form",
+      "Transfer between spouses / divorce"
+    ]
+  },
+  {
+    "code": "NH",
+    "state": "New Hampshire",
+    "conveyance_statute": "N.H. Rev. Stat. § 477:7",
+    "recording_statute": "N.H. Rev. Stat. § 478:4",
+    "recorder_office": "Registry of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "RSA 78-B:2: Non-contractual transfer / gift",
+      "Divorce property division"
+    ]
+  },
+  {
+    "code": "NJ",
+    "state": "New Jersey",
+    "conveyance_statute": "N.J. Stat. § 46:3-13",
+    "recording_statute": "N.J. Stat. § 46:26A-3",
+    "recorder_office": "County Clerk / Register of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "NJSA 46:15-10(a): Consideration of less than $100",
+      "Transfer between spouses / divorce"
+    ]
+  },
+  {
+    "code": "NM",
+    "state": "New Mexico",
+    "conveyance_statute": "N.M. Stat. § 47-1-44",
+    "recording_statute": "N.M. Stat. § 14-8-4",
+    "recorder_office": "County Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Transfer without consideration",
+      "Interspousal deed"
+    ]
+  },
+  {
+    "code": "NY",
+    "state": "New York",
+    "conveyance_statute": "N.Y. Real Prop. Law § 258 (Sched. G)",
+    "recording_statute": "N.Y. Real Prop. Law § 333",
+    "recorder_office": "County Clerk / City Register",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Tax Law § 1405: Conveyance without consideration (gift)",
+      "Transfer incident to divorce"
+    ]
+  },
+  {
+    "code": "NC",
+    "state": "North Carolina",
+    "conveyance_statute": "N.C. Gen. Stat. § 39-1",
+    "recording_statute": "N.C. Gen. Stat. § 161-14",
+    "recorder_office": "Register of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "NCGS 105-228.29: Transfer by gift or under will",
+      "Transfer between spouses"
+    ]
+  },
+  {
+    "code": "ND",
+    "state": "North Dakota",
+    "conveyance_statute": "N.D. Cent. Code § 47-10-05",
+    "recording_statute": "N.D. Cent. Code § 11-18-05",
+    "recorder_office": "County Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "NDCC 11-18-02.2: Gift transfer",
+      "Divorce property division"
+    ]
+  },
+  {
+    "code": "OH",
+    "state": "Ohio",
+    "conveyance_statute": "Ohio Rev. Code § 5302.11",
+    "recording_statute": "Ohio Rev. Code § 317.08",
+    "recorder_office": "County Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "ORC 319.54(G)(3): Transfer between spouses / divorce",
+      "Gift transfer without payment"
+    ]
+  },
+  {
+    "code": "OK",
+    "state": "Oklahoma",
+    "conveyance_statute": "16 O.S. § 41",
+    "recording_statute": "19 O.S. § 286",
+    "recorder_office": "County Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "68 O.S. § 3202: Deed without consideration / gift",
+      "Interspousal transfer"
+    ]
+  },
+  {
+    "code": "OR",
+    "state": "Oregon",
+    "conveyance_statute": "Or. Rev. Stat. § 93.865",
+    "recording_statute": "Or. Rev. Stat. § 205.130",
+    "recorder_office": "County Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Transfer without monetary consideration",
+      "Interspousal transfer"
+    ]
+  },
+  {
+    "code": "PA",
+    "state": "Pennsylvania",
+    "conveyance_statute": "21 P.S. § 7",
+    "recording_statute": "16 P.S. § 9751",
+    "recorder_office": "Recorder of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "72 P.S. § 8102-C.3: Transfer between husband and wife",
+      "Transfer between parent and child"
+    ]
+  },
+  {
+    "code": "RI",
+    "state": "Rhode Island",
+    "conveyance_statute": "R.I. Gen. Laws § 34-11-2",
+    "recording_statute": "R.I. Gen. Laws § 34-13-1",
+    "recorder_office": "Recorder of Deeds / Town Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "RIGL 44-25-2: Consideration of $100 or less",
+      "Transfer incident to divorce"
+    ]
+  },
+  {
+    "code": "SC",
+    "state": "South Carolina",
+    "conveyance_statute": "S.C. Code § 27-7-10",
+    "recording_statute": "S.C. Code § 30-5-30",
+    "recorder_office": "Register of Deeds / Clerk of Court",
+    "requires_witnesses": true,
+    "witness_count": 2,
+    "common_transfer_tax_exemptions": [
+      "SC Code 12-24-40: Value of realty less than $100",
+      "Transfer between spouses / divorce"
+    ]
+  },
+  {
+    "code": "SD",
+    "state": "South Dakota",
+    "conveyance_statute": "S.D. Codified Laws § 43-25-11",
+    "recording_statute": "S.D. Codified Laws § 7-9-1",
+    "recorder_office": "Register of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "SDCL 43-4-22: Transfer between spouses / divorce",
+      "Gift transfer"
+    ]
+  },
+  {
+    "code": "TN",
+    "state": "Tennessee",
+    "conveyance_statute": "Tenn. Code § 66-5-103",
+    "recording_statute": "Tenn. Code § 66-24-101",
+    "recorder_office": "County Register of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "TCA 67-4-409: Transfer between spouses / divorce decree",
+      "Gift conveyance"
+    ]
+  },
+  {
+    "code": "TX",
+    "state": "Texas",
+    "conveyance_statute": "Tex. Prop. Code § 5.022",
+    "recording_statute": "Tex. Prop. Code § 11.003",
+    "recorder_office": "County Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "No state transfer tax applies in Texas",
+      "Transfer between spouses / partition of community property",
+      "Transfer to living trust"
+    ]
+  },
+  {
+    "code": "UT",
+    "state": "Utah",
+    "conveyance_statute": "Utah Code § 57-1-13",
+    "recording_statute": "Utah Code § 17-21-20",
+    "recorder_office": "County Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Utah Code 59-12-104: Gift transfer",
+      "Interspousal deed"
+    ]
+  },
+  {
+    "code": "VT",
+    "state": "Vermont",
+    "conveyance_statute": "Vt. Stat. tit. 27 § 341",
+    "recording_statute": "Vt. Stat. tit. 24 § 1154",
+    "recorder_office": "Town Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "32 VSA 9603: Transfer between spouses / divorce",
+      "Gift transfer"
+    ]
+  },
+  {
+    "code": "VA",
+    "state": "Virginia",
+    "conveyance_statute": "Va. Code § 55.1-300",
+    "recording_statute": "Va. Code § 17.1-223",
+    "recorder_office": "Clerk of the Circuit Court",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Va. Code 58.1-811: Transfer between spouses / divorce decree",
+      "Gift without consideration"
+    ]
+  },
+  {
+    "code": "WA",
+    "state": "Washington",
+    "conveyance_statute": "Wash. Rev. Code § 64.04.050",
+    "recording_statute": "Wash. Rev. Code § 65.04.045",
+    "recorder_office": "County Auditor / Recorder",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "WAC 458-61A-201: Gift transfer without consideration",
+      "WAC 458-61A-203: Transfer pursuant to divorce settlement"
+    ]
+  },
+  {
+    "code": "WV",
+    "state": "West Virginia",
+    "conveyance_statute": "W. Va. Code § 36-3-5",
+    "recording_statute": "W. Va. Code § 39-1-2",
+    "recorder_office": "County Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "WV Code 11-22-1: Transfer between husband and wife",
+      "Gift transfer"
+    ]
+  },
+  {
+    "code": "WI",
+    "state": "Wisconsin",
+    "conveyance_statute": "Wis. Stat. § 706.10",
+    "recording_statute": "Wis. Stat. § 59.43",
+    "recorder_office": "Register of Deeds",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Wis. Stat. 77.25(8): Transfer between spouses / divorce judgment",
+      "Gift transfer"
+    ]
+  },
+  {
+    "code": "WY",
+    "state": "Wyoming",
+    "conveyance_statute": "Wyo. Stat. § 34-2-104",
+    "recording_statute": "Wyo. Stat. § 18-3-401",
+    "recorder_office": "County Clerk",
+    "requires_witnesses": false,
+    "witness_count": 0,
+    "common_transfer_tax_exemptions": [
+      "Transfer without monetary consideration",
+      "Interspousal deed"
+    ]
+  }
+]

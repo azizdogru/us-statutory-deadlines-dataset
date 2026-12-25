@@ -1,0 +1,52 @@
+code,state,deposit_return_days,deposit_limit,deposit_statute,sublease_statute,landlord_consent_rule
+AL,Alabama,60,1 Month Rent,Ala. Code § 35-9A-201,Ala. Code § 35-9A-101,Master lease specifies sublease conditions.
+AK,Alaska,14,2 Months Rent,AS § 34.03.070,Alaska Stat. § 34.03.010,Subletting requires landlord consent under Uniform Residential Landlord and Tenant Act.
+AZ,Arizona,14,1.5 Months Rent,A.R.S. § 33-1321,Ariz. Rev. Stat. § 33-1314,Subletting terms controlled by master agreement.
+AR,Arkansas,60,2 Months Rent,Ark. Code § 18-16-305,Ark. Code § 18-17-101,Master lease specifies assignment covenants.
+CA,California,21,1 Month Rent (AB 12),Cal. Civ. Code § 1950.5,Cal. Civ. Code § 1951.4,"Lease may require written landlord consent. If lease is silent, subletting is permitted."
+CO,Colorado,30,No Statutory Limit,C.R.S. § 38-12-103,Colo. Rev. Stat. § 38-12-103,Subletting requires landlord permission if specified in lease.
+CT,Connecticut,30,2 Months Rent (1 Mo if 62+),C.G.S. § 47a-21,Conn. Gen. Stat. § 47a-1,Sublease covenants governed by master lease.
+DE,Delaware,20,1 Month Rent (1+ Yr Lease),25 Del. C. § 5514,25 Del. C. § 5101,Landlord consent cannot be unreasonably withheld under Delaware Code.
+DC,District of Columbia,45,See state statute,14 DCMR § 309,D.C. Code § 42-3501.01,Subletting governed by lease and DC tenant protection laws.
+FL,Florida,15,No Statutory Limit,Fla. Stat. § 83.49,Fla. Stat. § 83.56,Subletting governed strictly by the terms of the master lease agreement.
+GA,Georgia,30,No Statutory Limit,O.C.G.A. § 44-7-34,O.C.G.A. § 44-7-1,Subletting without landlord consent creates a tenant at sufferance.
+HI,Hawaii,14,1 Month Rent,HRS § 521-44,Haw. Rev. Stat. § 521-1,Subletting governed by landlord agreement.
+ID,Idaho,21,No Statutory Limit,Idaho Code § 6-321,Idaho Code § 6-301,Subletting terms subject to contract terms.
+IL,Illinois,30,No Statutory Limit,765 ILCS 710/1,765 ILCS 705,"In Chicago and Illinois, landlord cannot unreasonably withhold consent to sublease."
+IN,Indiana,45,No Statutory Limit,IC § 32-31-3-12,Ind. Code § 32-31-1-1,Subletting subject to master lease contract terms.
+IA,Iowa,30,2 Months Rent,Iowa Code § 562A.12,Iowa Code § 562A.1,Sublease terms governed by rental agreement.
+KS,Kansas,30,1 Month Unfurnished (1.5 Mo Furnished),KSA § 58-2550,Kan. Stat. § 58-2540,Sublease subject to master lease rules.
+KY,Kentucky,30,No Statutory Limit,KRS § 383.580,Ky. Rev. Stat. § 383.505,URLTA rules apply where adopted by locality.
+LA,Louisiana,30,No Statutory Limit,La. R.S. § 9:3251,La. Civ. Code art. 2713,Lessee has the right to sublease unless that right is expressly withheld in the lease.
+ME,Maine,30,2 Months Rent,14 MRS § 6033,Me. Rev. Stat. tit. 14 § 6001,Sublease rights governed by master lease.
+MD,Maryland,45,2 Months Rent,RP § 8-203,Md. Code Real Prop. § 8-208,Sublease terms govern subject to landlord written consent.
+MA,Massachusetts,30,1 Month Rent,M.G.L. c. 186 § 15B,Mass. Gen. Laws ch. 186 § 15B,Subletting permitted unless explicitly prohibited by master lease.
+MI,Michigan,30,1.5 Months Rent,MCL § 554.609,Mich. Comp. Laws § 554.601,Landlord consent required if designated in rental contract.
+MN,Minnesota,21,No Statutory Limit,Minn. Stat. § 504B.178,Minn. Stat. § 504B.001,Subletting governed by written lease covenants.
+MS,Mississippi,45,No Statutory Limit,Miss. Code § 89-8-21,Miss. Code § 89-8-1,Subletting governed by landlord approval.
+MO,Missouri,30,2 Months Rent,RSMo § 535.300,Mo. Rev. Stat. § 441.030,No tenant may assign or transfer lease of less than 2 years without written landlord consent.
+MT,Montana,30,No Statutory Limit,MCA § 70-25-202,Mont. Code § 70-24-101,Subletting terms controlled by rental contract.
+NE,Nebraska,14,1 Month Rent (1.25 Mo for Pets),Neb. Rev. Stat. § 76-1416,Neb. Rev. Stat. § 76-1401,Tenant may sublet with landlord approval.
+NV,Nevada,30,3 Months Rent,NRS § 118A.242,Nev. Rev. Stat. § 118A.010,Subletting controlled by lease agreement terms.
+NH,New Hampshire,30,See state statute,RSA § 540-A:7,N.H. Rev. Stat. § 540:1,Subletting governed by lease covenants.
+NJ,New Jersey,30,See state statute,N.J.S.A. § 46:8-21.1,N.J. Stat. § 2A:18-53,Sublease restrictions strictly enforced pursuant to lease terms.
+NM,New Mexico,30,See state statute,NMSA § 47-8-18,N.M. Stat. § 47-8-1,Rental agreement controls subletting rights.
+NY,New York,14,See state statute,N.Y. GOL § 7-108,N.Y. Real Prop. Law § 226-b,"Tenants in buildings with 4+ units have statutory right to sublease with landlord consent, which cannot be unreasonably withheld."
+NC,North Carolina,30,See state statute,N.C.G.S. § 42-52,N.C. Gen. Stat. § 42-42,Subletting requires consent if lease clause prohibits assignment.
+ND,North Dakota,30,See state statute,NDCC § 47-16-07.1,N.D. Cent. Code § 47-16-01,Subletting governed by lease agreement.
+OH,Ohio,30,No Statutory Limit,R.C. § 5321.16,Ohio Rev. Code § 5321.05,Tenant may sublet unless lease explicitly restricts.
+OK,Oklahoma,45,No Statutory Limit,41 O.S. § 115,41 O.S. § 101,Subletting requires consent if specified in contract.
+OR,Oregon,31,No Statutory Limit,ORS § 90.300,Or. Rev. Stat. § 90.100,Landlord consent requirements strictly enforced.
+PA,Pennsylvania,30,"2 Months Rent (1st yr), 1 Mo (2nd+ yr)",68 P.S. § 250.512,68 P.S. § 250.501,Master lease governs assignment and sublet rights.
+RI,Rhode Island,20,See state statute,RIGL § 34-18-19,R.I. Gen. Laws § 34-18-1,Sublease subject to landlord written consent.
+SC,South Carolina,30,See state statute,SC Code § 27-40-410,S.C. Code § 27-40-10,Subletting controlled by landlord agreement.
+SD,South Dakota,14,See state statute,SDCL § 43-32-24,S.D. Codified Laws § 43-32-1,Master lease specifies subletting rules.
+TN,Tennessee,30,No Statutory Limit,TCA § 66-28-301,Tenn. Code § 66-28-505,URLTA guidelines govern subletting and tenant obligations.
+TX,Texas,30,No Statutory Limit,Tex. Prop. Code § 92.103,Tex. Prop. Code § 91.005,Subletting without prior landlord consent is prohibited by state statute even if lease is silent.
+UT,Utah,30,No Statutory Limit,Utah Code § 57-17-3,Utah Code § 78B-6-801,Subletting without permission may trigger unlawful detainer.
+VT,Vermont,14,No Statutory Limit (Local limits e.g. Burlington),9 V.S.A. § 4461,Vt. Stat. tit. 9 § 4451,Sublease terms controlled by written contract.
+VA,Virginia,45,2 Months Rent,Va. Code § 55.1-1226,Va. Code § 55.1-1204,VRLTA rules govern sublease rights and landlord consent protocols.
+WA,Washington,30,No Statutory Limit,RCW 59.18.280,Wash. Rev. Code § 59.18,Sublease terms governed by written master lease agreement.
+WV,West Virginia,60,See state statute,W. Va. Code § 37-6A-2,W. Va. Code § 37-6-1,Master lease controls sublease rights.
+WI,Wisconsin,21,No Statutory Limit,ATCP § 134.06,Wis. Stat. § 704.09,Sublease permitted unless prohibited in master lease.
+WY,Wyoming,30,No Statutory Limit,W.S. § 1-21-1208,Wyo. Stat. § 1-21-1201,Subletting subject to master lease contract.
